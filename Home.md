@@ -1,7 +1,8 @@
 Welcome to the MarkupAndroid wiki!
 
 So, this library is for highlighting or adding note to a particular text.
-![note](images/note.png)
+
+[Watch it in action here](https://www.youtube.com/watch?v=D20zPvYrUsI)
 
 ### How to add
 Add this in the project level build.gradle:
