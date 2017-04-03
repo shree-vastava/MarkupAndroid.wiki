@@ -46,3 +46,5 @@ If you want to add multiple Notesin a page, create Notes objects (The model clas
                 
                 MarkupAndorid markUp = new MarkupAndorid();
                 markUp.addAll(MainActivity.this,textView,notesList,highList); //notesList and highList are the lists of corresponding objects. exactly like in the above examples
+![](http://www.imageno.com/crqs0a1c8hsrpic.html)
+![](http://www.imageno.com/ryrspv3517lipic.html)
