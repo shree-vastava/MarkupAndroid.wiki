@@ -2,6 +2,7 @@ Welcome to the MarkupAndroid wiki!
 
 So, this library is for highlighting or adding note to a particular text.
 
+![Alt attribute text Here](images/highlight.PNG)
 ### How to add
 Add this in the project level build.gradle:
 
