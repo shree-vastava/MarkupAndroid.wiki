@@ -1,7 +1,6 @@
 Welcome to the MarkupAndroid wiki!
 
 So, this library is for highlighting or adding note to a particular text.
-![Note](![](http://www.imageno.com/crqs0a1c8hsrpic.html) ![HIghlight](http://www.imageno.com/ryrspv3517lipic.html))
 
 ### How to add
 Add this in the project level build.gradle:
